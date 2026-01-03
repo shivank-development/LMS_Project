@@ -1,4 +1,4 @@
-# Internship Learning Management System (LMS)
+# Learning Management System (LMS)
 
 A full-stack LMS with strict Role-Based Access Control, sequential learning paths, and dynamic certificate generation.
 
